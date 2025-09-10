@@ -1,0 +1,4863 @@
+{
+  "Version": 1,
+  "Hash": "yQXP8qSudKsLFklekzzv+jLybC91Wf0c5R0XHqGCeQ4=",
+  "Source": "Payroll.Web",
+  "BasePath": "_content/Payroll.Web",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Payroll.Web\\wwwroot",
+      "Source": "Payroll.Web",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\images\\employees\\employee_293d2f81-f40f-490f-9cbc-6c2f9c31999a.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "images/employees/employee_293d2f81-f40f-490f-9cbc-6c2f9c31999a#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "cuybghs6ev",
+      "Integrity": "JLl8CsS1EmgZoMc2SzZoNSfAI1D9PwzLMhBR49QVJFY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\employees\\employee_293d2f81-f40f-490f-9cbc-6c2f9c31999a.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\images\\employees\\employee_9ed7ba9d-c97b-4e7d-af3b-60dc0d392d61.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "images/employees/employee_9ed7ba9d-c97b-4e7d-af3b-60dc0d392d61#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "o4tk9uk7lw",
+      "Integrity": "iE7lK6GD3YP+1dynokWjUMBewDnIEl9I8Ze7yRUSKpk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\employees\\employee_9ed7ba9d-c97b-4e7d-af3b-60dc0d392d61.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\099086c9-157e-409a-8049-6c6cdb3e533b.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/099086c9-157e-409a-8049-6c6cdb3e533b#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "cgko2ci7rv",
+      "Integrity": "jE/ecc2IuGx5xALhq4ysbHQT3QsBf5iU3QtuG4hMNhU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\099086c9-157e-409a-8049-6c6cdb3e533b.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\0b61c7e9-bba8-4195-9e98-2a381789755d.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/0b61c7e9-bba8-4195-9e98-2a381789755d#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "jrn7g6x08l",
+      "Integrity": "D2zsi0Moig0Z5uJ7VU/yireu6A+QVdEmUDHvZFYygfQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\0b61c7e9-bba8-4195-9e98-2a381789755d.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\0bdf59ae-7888-4a2c-8b8f-0f6f79fc8089.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/0bdf59ae-7888-4a2c-8b8f-0f6f79fc8089#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "djb2spq8c2",
+      "Integrity": "FxnpVPzGbweiBaRJ7aRK59RN8PGiUipjqdAFC5CBt2Q=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\0bdf59ae-7888-4a2c-8b8f-0f6f79fc8089.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\0ebe880a-eefa-4136-a83b-d9c6fdc00a50.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/0ebe880a-eefa-4136-a83b-d9c6fdc00a50#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "l5sie0p15v",
+      "Integrity": "9wLEeC4u8Q7o2UTZNalNoKQmodo4Of+RFcZGwW4MwHU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\0ebe880a-eefa-4136-a83b-d9c6fdc00a50.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\14be0aad-1444-4fd5-9543-4ad4a2e8c015.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/14be0aad-1444-4fd5-9543-4ad4a2e8c015#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "e928maqhyx",
+      "Integrity": "jiRsKT6WhFnHKOda+qU/r8++76DCGdwBNUU3iCPpu6I=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\14be0aad-1444-4fd5-9543-4ad4a2e8c015.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\1e7595e2-a62e-4fc3-a27d-6ae30edfbe92.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/1e7595e2-a62e-4fc3-a27d-6ae30edfbe92#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "721obru49l",
+      "Integrity": "XzKEBxcE5SZxek0r41NCfvrVw9qTEdnUe8KKkTfTtgg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\1e7595e2-a62e-4fc3-a27d-6ae30edfbe92.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\201c6a4a-b653-4d17-88c2-bcbecd81e62f.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/201c6a4a-b653-4d17-88c2-bcbecd81e62f#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "721obru49l",
+      "Integrity": "XzKEBxcE5SZxek0r41NCfvrVw9qTEdnUe8KKkTfTtgg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\201c6a4a-b653-4d17-88c2-bcbecd81e62f.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\21f38afd-85cb-4b95-84e6-87bbf50e0787.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/21f38afd-85cb-4b95-84e6-87bbf50e0787#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "igqdpzu6pq",
+      "Integrity": "MkyZdFmmgnkFz1UHMfCzyu28cMK9bI/JYYvT537s+0o=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\21f38afd-85cb-4b95-84e6-87bbf50e0787.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\25a1a192-6107-401f-b747-8a1bf0b2df09.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/25a1a192-6107-401f-b747-8a1bf0b2df09#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "djb2spq8c2",
+      "Integrity": "FxnpVPzGbweiBaRJ7aRK59RN8PGiUipjqdAFC5CBt2Q=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\25a1a192-6107-401f-b747-8a1bf0b2df09.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\26df73f3-d43e-4ab7-824a-4d1c6aecb371.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/26df73f3-d43e-4ab7-824a-4d1c6aecb371#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "8zbomhsda5",
+      "Integrity": "XPO43uMzvByTCF0N3+FZgnsyofrXnRNOEojNgqiTKXk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\26df73f3-d43e-4ab7-824a-4d1c6aecb371.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\29433e73-3e62-4a42-8894-da82ab5bfb21.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/29433e73-3e62-4a42-8894-da82ab5bfb21#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3lu0ozg2y2",
+      "Integrity": "KWHsVMlhqh7yteTMYI4mesyx95fEHXExE+YSOPeMeAs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\29433e73-3e62-4a42-8894-da82ab5bfb21.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\38b8ed27-8e6f-4e7e-a6ff-febd2443260b.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/38b8ed27-8e6f-4e7e-a6ff-febd2443260b#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "dvi8i0ek6v",
+      "Integrity": "iUOl0M4/wbon93EzIbTAtUzsRshoPCvGMuyNEuiCwH0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\38b8ed27-8e6f-4e7e-a6ff-febd2443260b.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\4115dba2-fc2c-4404-87c9-f719a52f5a6b.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/4115dba2-fc2c-4404-87c9-f719a52f5a6b#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "dvi8i0ek6v",
+      "Integrity": "iUOl0M4/wbon93EzIbTAtUzsRshoPCvGMuyNEuiCwH0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\4115dba2-fc2c-4404-87c9-f719a52f5a6b.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\4a98fc13-9dff-4a73-bb99-df964a36fe2d.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/4a98fc13-9dff-4a73-bb99-df964a36fe2d#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "v15kbwlnkb",
+      "Integrity": "k9FgcYl8EiVZapDfRPtIJRIG5W+NyxntaEyjp+njkDY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\4a98fc13-9dff-4a73-bb99-df964a36fe2d.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\52947a32-71fb-494c-829b-564fe1aabf3e.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/52947a32-71fb-494c-829b-564fe1aabf3e#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "x2rl5vifw2",
+      "Integrity": "p6K57qVE2F/KMeF2Cka7gJtgeZL58V0VCPWU/H+3Oxk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\52947a32-71fb-494c-829b-564fe1aabf3e.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\536609c8-be12-44a3-8a15-d24ba7a79e56.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/536609c8-be12-44a3-8a15-d24ba7a79e56#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "zvik2wpgjy",
+      "Integrity": "YREiX8WlWjqPfBFRHIy4c62PmmC1AYeAe8dNM++q/u4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\536609c8-be12-44a3-8a15-d24ba7a79e56.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\5743536f-9ada-4c15-9431-ffd4e7f9af69.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/5743536f-9ada-4c15-9431-ffd4e7f9af69#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "x2rl5vifw2",
+      "Integrity": "p6K57qVE2F/KMeF2Cka7gJtgeZL58V0VCPWU/H+3Oxk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\5743536f-9ada-4c15-9431-ffd4e7f9af69.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\5d2a1552-7624-4a97-9628-32f909a48909.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/5d2a1552-7624-4a97-9628-32f909a48909#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "59alwhfunh",
+      "Integrity": "12TPqL2ndDas9N405e3u1smyx+QnG89eK705F1miXSU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\5d2a1552-7624-4a97-9628-32f909a48909.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\67591b38-44d0-4d48-88f9-9f2243f1f22a.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/67591b38-44d0-4d48-88f9-9f2243f1f22a#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "v15kbwlnkb",
+      "Integrity": "k9FgcYl8EiVZapDfRPtIJRIG5W+NyxntaEyjp+njkDY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\67591b38-44d0-4d48-88f9-9f2243f1f22a.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\6e1e8c69-609a-4ca7-9a5d-912884ff108f.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/6e1e8c69-609a-4ca7-9a5d-912884ff108f#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "euak8igv8o",
+      "Integrity": "5sNdZco0yyQbagXBM2ZwNraqSD7a7z42lSy4RdeqBLE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\6e1e8c69-609a-4ca7-9a5d-912884ff108f.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\730c165b-fa5f-4d3c-9772-fffd8867f07b.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/730c165b-fa5f-4d3c-9772-fffd8867f07b#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "uiv8h8z4eu",
+      "Integrity": "llJ9MQIP4gMvPpG9cjuTEYDF/gJ3R2seHqPiru49z14=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\730c165b-fa5f-4d3c-9772-fffd8867f07b.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\76388c68-3641-47d9-9681-0fa4178b9775.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/76388c68-3641-47d9-9681-0fa4178b9775#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "sxrgp4wfcv",
+      "Integrity": "kAX5TArzNOLh4FbtOO/sfU+RB+Ch01tLEz3qWLflyW0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\76388c68-3641-47d9-9681-0fa4178b9775.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\78ea6c9f-3d38-435a-b12a-e427fb993454.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/78ea6c9f-3d38-435a-b12a-e427fb993454#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "q3kmhgcmkb",
+      "Integrity": "RkD8BSDnrXp/kqStYZst439W3DGlEDiUlw26dVoOo5s=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\78ea6c9f-3d38-435a-b12a-e427fb993454.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\7bdef1f4-6446-43b5-9f77-c0ebcae86f85.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/7bdef1f4-6446-43b5-9f77-c0ebcae86f85#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3lu0ozg2y2",
+      "Integrity": "KWHsVMlhqh7yteTMYI4mesyx95fEHXExE+YSOPeMeAs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\7bdef1f4-6446-43b5-9f77-c0ebcae86f85.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\7e867c09-b5a1-49bb-95b8-16c8d83dc52c.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/7e867c09-b5a1-49bb-95b8-16c8d83dc52c#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "v6jnzcmm8k",
+      "Integrity": "51Nu/xNEktcXVU9SqsosI+idTDFlE0ZuY41LBo15Jn0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\7e867c09-b5a1-49bb-95b8-16c8d83dc52c.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\840a703b-8d76-4b8b-9485-9839d4b23778.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/840a703b-8d76-4b8b-9485-9839d4b23778#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "36oryglo72",
+      "Integrity": "G6UGRQ3c3qAtiRJVIi8ExlSPvFeTbAsbpb+7KrpqAXw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\840a703b-8d76-4b8b-9485-9839d4b23778.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\885c647e-0c9c-4749-8e75-0a5124fc4e01.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/885c647e-0c9c-4749-8e75-0a5124fc4e01#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "cgko2ci7rv",
+      "Integrity": "jE/ecc2IuGx5xALhq4ysbHQT3QsBf5iU3QtuG4hMNhU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\885c647e-0c9c-4749-8e75-0a5124fc4e01.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\8b79c9fc-cdf9-4baf-bc1f-1f4ab9d4c611.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/8b79c9fc-cdf9-4baf-bc1f-1f4ab9d4c611#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "n9mynv14jz",
+      "Integrity": "xfcYp7mjiTbxUebdaYM7TgSVxHOtVWu6E7yyAYiAdpw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\8b79c9fc-cdf9-4baf-bc1f-1f4ab9d4c611.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\8db90cd4-beb2-433d-b907-9418ee23a89f.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/8db90cd4-beb2-433d-b907-9418ee23a89f#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "l5sie0p15v",
+      "Integrity": "9wLEeC4u8Q7o2UTZNalNoKQmodo4Of+RFcZGwW4MwHU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\8db90cd4-beb2-433d-b907-9418ee23a89f.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\8f4f2473-95f8-451a-ae6d-57e2af1716ee.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/8f4f2473-95f8-451a-ae6d-57e2af1716ee#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "n9mynv14jz",
+      "Integrity": "xfcYp7mjiTbxUebdaYM7TgSVxHOtVWu6E7yyAYiAdpw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\8f4f2473-95f8-451a-ae6d-57e2af1716ee.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\98899758-673b-4eba-9ee1-8055dfedd204.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/98899758-673b-4eba-9ee1-8055dfedd204#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "q3kmhgcmkb",
+      "Integrity": "RkD8BSDnrXp/kqStYZst439W3DGlEDiUlw26dVoOo5s=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\98899758-673b-4eba-9ee1-8055dfedd204.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\992177b1-6fe6-43b3-adc4-20bd96b6aec3.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/992177b1-6fe6-43b3-adc4-20bd96b6aec3#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "sxrgp4wfcv",
+      "Integrity": "kAX5TArzNOLh4FbtOO/sfU+RB+Ch01tLEz3qWLflyW0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\992177b1-6fe6-43b3-adc4-20bd96b6aec3.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\9cceb1a4-fa9a-4212-97fd-f88ee357d5a1.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/9cceb1a4-fa9a-4212-97fd-f88ee357d5a1#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "zvik2wpgjy",
+      "Integrity": "YREiX8WlWjqPfBFRHIy4c62PmmC1AYeAe8dNM++q/u4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\9cceb1a4-fa9a-4212-97fd-f88ee357d5a1.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\ab47d192-359e-4619-9944-521c2982ce77.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/ab47d192-359e-4619-9944-521c2982ce77#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "85gzpycmc3",
+      "Integrity": "fP2Zyjtt4PtkDM/EoTch7wElHIUMT9Lxty6kYaXhAmY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\ab47d192-359e-4619-9944-521c2982ce77.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\ad34db8b-dd31-49a4-9718-4d3259a7c9b1.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/ad34db8b-dd31-49a4-9718-4d3259a7c9b1#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "igqdpzu6pq",
+      "Integrity": "MkyZdFmmgnkFz1UHMfCzyu28cMK9bI/JYYvT537s+0o=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\ad34db8b-dd31-49a4-9718-4d3259a7c9b1.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\b3fbbfd2-9e34-4451-87a4-61e8f5623b10.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/b3fbbfd2-9e34-4451-87a4-61e8f5623b10#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "v6jnzcmm8k",
+      "Integrity": "51Nu/xNEktcXVU9SqsosI+idTDFlE0ZuY41LBo15Jn0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\b3fbbfd2-9e34-4451-87a4-61e8f5623b10.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\c23e0339-4cc2-45da-a4c4-f26d865f794e.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/c23e0339-4cc2-45da-a4c4-f26d865f794e#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "jrn7g6x08l",
+      "Integrity": "D2zsi0Moig0Z5uJ7VU/yireu6A+QVdEmUDHvZFYygfQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\c23e0339-4cc2-45da-a4c4-f26d865f794e.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\c25d3206-bcaa-4e62-a54e-c1c71b997cdb_1.docx",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/c25d3206-bcaa-4e62-a54e-c1c71b997cdb_1#[.{fingerprint}]?.docx",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "avaogp9wbo",
+      "Integrity": "+g5Q8sRB6g6i7trd0CSmvoyjQFfIAi6trwDgW4C9ITw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\c25d3206-bcaa-4e62-a54e-c1c71b997cdb_1.docx"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\cd0155e2-ec9a-488a-9208-90c1a742574b.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/cd0155e2-ec9a-488a-9208-90c1a742574b#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "59alwhfunh",
+      "Integrity": "12TPqL2ndDas9N405e3u1smyx+QnG89eK705F1miXSU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cd0155e2-ec9a-488a-9208-90c1a742574b.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\d0aa7a8a-65e7-4df6-a04b-ac74102dff9d.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/d0aa7a8a-65e7-4df6-a04b-ac74102dff9d#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "euak8igv8o",
+      "Integrity": "5sNdZco0yyQbagXBM2ZwNraqSD7a7z42lSy4RdeqBLE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\d0aa7a8a-65e7-4df6-a04b-ac74102dff9d.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\d1571a8f-575b-4682-b470-8d14aa7c106e.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/d1571a8f-575b-4682-b470-8d14aa7c106e#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "e928maqhyx",
+      "Integrity": "jiRsKT6WhFnHKOda+qU/r8++76DCGdwBNUU3iCPpu6I=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\d1571a8f-575b-4682-b470-8d14aa7c106e.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\d8b51d63-3136-4a9d-bab1-cdf6d30ec2df.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/d8b51d63-3136-4a9d-bab1-cdf6d30ec2df#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "85gzpycmc3",
+      "Integrity": "fP2Zyjtt4PtkDM/EoTch7wElHIUMT9Lxty6kYaXhAmY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\d8b51d63-3136-4a9d-bab1-cdf6d30ec2df.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\e2e54435-26e2-43ff-ba60-ad94a463ba32.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/e2e54435-26e2-43ff-ba60-ad94a463ba32#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "36oryglo72",
+      "Integrity": "G6UGRQ3c3qAtiRJVIi8ExlSPvFeTbAsbpb+7KrpqAXw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\e2e54435-26e2-43ff-ba60-ad94a463ba32.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\e43bf9b1-f391-4ce8-97af-e5d3fa07dfed.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/e43bf9b1-f391-4ce8-97af-e5d3fa07dfed#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "uiv8h8z4eu",
+      "Integrity": "llJ9MQIP4gMvPpG9cjuTEYDF/gJ3R2seHqPiru49z14=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\e43bf9b1-f391-4ce8-97af-e5d3fa07dfed.jpg"
+    },
+    {
+      "Identity": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\f01fbddb-3858-4b92-8b08-bc2172dc45cf.jpg",
+      "SourceId": "Payroll.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\",
+      "BasePath": "_content/Payroll.Web",
+      "RelativePath": "uploads/f01fbddb-3858-4b92-8b08-bc2172dc45cf#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "8zbomhsda5",
+      "Integrity": "XPO43uMzvByTCF0N3+FZgnsyofrXnRNOEojNgqiTKXk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\f01fbddb-3858-4b92-8b08-bc2172dc45cf.jpg"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "images/employees/employee_293d2f81-f40f-490f-9cbc-6c2f9c31999a.cuybghs6ev.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\images\\employees\\employee_293d2f81-f40f-490f-9cbc-6c2f9c31999a.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "29471"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JLl8CsS1EmgZoMc2SzZoNSfAI1D9PwzLMhBR49QVJFY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 Aug 2025 23:38:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "cuybghs6ev"
+        },
+        {
+          "Name": "label",
+          "Value": "images/employees/employee_293d2f81-f40f-490f-9cbc-6c2f9c31999a.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-JLl8CsS1EmgZoMc2SzZoNSfAI1D9PwzLMhBR49QVJFY="
+        }
+      ]
+    },
+    {
+      "Route": "images/employees/employee_293d2f81-f40f-490f-9cbc-6c2f9c31999a.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\images\\employees\\employee_293d2f81-f40f-490f-9cbc-6c2f9c31999a.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "29471"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JLl8CsS1EmgZoMc2SzZoNSfAI1D9PwzLMhBR49QVJFY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 Aug 2025 23:38:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-JLl8CsS1EmgZoMc2SzZoNSfAI1D9PwzLMhBR49QVJFY="
+        }
+      ]
+    },
+    {
+      "Route": "images/employees/employee_9ed7ba9d-c97b-4e7d-af3b-60dc0d392d61.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\images\\employees\\employee_9ed7ba9d-c97b-4e7d-af3b-60dc0d392d61.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8259"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iE7lK6GD3YP+1dynokWjUMBewDnIEl9I8Ze7yRUSKpk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 26 Aug 2025 12:53:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-iE7lK6GD3YP+1dynokWjUMBewDnIEl9I8Ze7yRUSKpk="
+        }
+      ]
+    },
+    {
+      "Route": "images/employees/employee_9ed7ba9d-c97b-4e7d-af3b-60dc0d392d61.o4tk9uk7lw.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\images\\employees\\employee_9ed7ba9d-c97b-4e7d-af3b-60dc0d392d61.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8259"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iE7lK6GD3YP+1dynokWjUMBewDnIEl9I8Ze7yRUSKpk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 26 Aug 2025 12:53:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "o4tk9uk7lw"
+        },
+        {
+          "Name": "label",
+          "Value": "images/employees/employee_9ed7ba9d-c97b-4e7d-af3b-60dc0d392d61.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-iE7lK6GD3YP+1dynokWjUMBewDnIEl9I8Ze7yRUSKpk="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/099086c9-157e-409a-8049-6c6cdb3e533b.cgko2ci7rv.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\099086c9-157e-409a-8049-6c6cdb3e533b.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "290231"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jE/ecc2IuGx5xALhq4ysbHQT3QsBf5iU3QtuG4hMNhU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 08:34:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "cgko2ci7rv"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/099086c9-157e-409a-8049-6c6cdb3e533b.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jE/ecc2IuGx5xALhq4ysbHQT3QsBf5iU3QtuG4hMNhU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/099086c9-157e-409a-8049-6c6cdb3e533b.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\099086c9-157e-409a-8049-6c6cdb3e533b.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "290231"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jE/ecc2IuGx5xALhq4ysbHQT3QsBf5iU3QtuG4hMNhU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 08:34:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jE/ecc2IuGx5xALhq4ysbHQT3QsBf5iU3QtuG4hMNhU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/0b61c7e9-bba8-4195-9e98-2a381789755d.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\0b61c7e9-bba8-4195-9e98-2a381789755d.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "188221"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"D2zsi0Moig0Z5uJ7VU/yireu6A+QVdEmUDHvZFYygfQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:01:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-D2zsi0Moig0Z5uJ7VU/yireu6A+QVdEmUDHvZFYygfQ="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/0b61c7e9-bba8-4195-9e98-2a381789755d.jrn7g6x08l.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\0b61c7e9-bba8-4195-9e98-2a381789755d.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "188221"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"D2zsi0Moig0Z5uJ7VU/yireu6A+QVdEmUDHvZFYygfQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:01:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jrn7g6x08l"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/0b61c7e9-bba8-4195-9e98-2a381789755d.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-D2zsi0Moig0Z5uJ7VU/yireu6A+QVdEmUDHvZFYygfQ="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/0bdf59ae-7888-4a2c-8b8f-0f6f79fc8089.djb2spq8c2.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\0bdf59ae-7888-4a2c-8b8f-0f6f79fc8089.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "167051"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"FxnpVPzGbweiBaRJ7aRK59RN8PGiUipjqdAFC5CBt2Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 20:53:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "djb2spq8c2"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/0bdf59ae-7888-4a2c-8b8f-0f6f79fc8089.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-FxnpVPzGbweiBaRJ7aRK59RN8PGiUipjqdAFC5CBt2Q="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/0bdf59ae-7888-4a2c-8b8f-0f6f79fc8089.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\0bdf59ae-7888-4a2c-8b8f-0f6f79fc8089.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "167051"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"FxnpVPzGbweiBaRJ7aRK59RN8PGiUipjqdAFC5CBt2Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 20:53:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-FxnpVPzGbweiBaRJ7aRK59RN8PGiUipjqdAFC5CBt2Q="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/0ebe880a-eefa-4136-a83b-d9c6fdc00a50.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\0ebe880a-eefa-4136-a83b-d9c6fdc00a50.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "98206"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9wLEeC4u8Q7o2UTZNalNoKQmodo4Of+RFcZGwW4MwHU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:24:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9wLEeC4u8Q7o2UTZNalNoKQmodo4Of+RFcZGwW4MwHU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/0ebe880a-eefa-4136-a83b-d9c6fdc00a50.l5sie0p15v.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\0ebe880a-eefa-4136-a83b-d9c6fdc00a50.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "98206"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9wLEeC4u8Q7o2UTZNalNoKQmodo4Of+RFcZGwW4MwHU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:24:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "l5sie0p15v"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/0ebe880a-eefa-4136-a83b-d9c6fdc00a50.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9wLEeC4u8Q7o2UTZNalNoKQmodo4Of+RFcZGwW4MwHU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/14be0aad-1444-4fd5-9543-4ad4a2e8c015.e928maqhyx.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\14be0aad-1444-4fd5-9543-4ad4a2e8c015.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "437938"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jiRsKT6WhFnHKOda+qU/r8++76DCGdwBNUU3iCPpu6I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 09 Sep 2025 14:29:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "e928maqhyx"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/14be0aad-1444-4fd5-9543-4ad4a2e8c015.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jiRsKT6WhFnHKOda+qU/r8++76DCGdwBNUU3iCPpu6I="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/14be0aad-1444-4fd5-9543-4ad4a2e8c015.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\14be0aad-1444-4fd5-9543-4ad4a2e8c015.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "437938"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jiRsKT6WhFnHKOda+qU/r8++76DCGdwBNUU3iCPpu6I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 09 Sep 2025 14:29:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jiRsKT6WhFnHKOda+qU/r8++76DCGdwBNUU3iCPpu6I="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/1e7595e2-a62e-4fc3-a27d-6ae30edfbe92.721obru49l.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\1e7595e2-a62e-4fc3-a27d-6ae30edfbe92.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "49112"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XzKEBxcE5SZxek0r41NCfvrVw9qTEdnUe8KKkTfTtgg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 22:03:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "721obru49l"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/1e7595e2-a62e-4fc3-a27d-6ae30edfbe92.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XzKEBxcE5SZxek0r41NCfvrVw9qTEdnUe8KKkTfTtgg="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/1e7595e2-a62e-4fc3-a27d-6ae30edfbe92.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\1e7595e2-a62e-4fc3-a27d-6ae30edfbe92.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "49112"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XzKEBxcE5SZxek0r41NCfvrVw9qTEdnUe8KKkTfTtgg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 22:03:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XzKEBxcE5SZxek0r41NCfvrVw9qTEdnUe8KKkTfTtgg="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/201c6a4a-b653-4d17-88c2-bcbecd81e62f.721obru49l.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\201c6a4a-b653-4d17-88c2-bcbecd81e62f.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "49112"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XzKEBxcE5SZxek0r41NCfvrVw9qTEdnUe8KKkTfTtgg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 22:03:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "721obru49l"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/201c6a4a-b653-4d17-88c2-bcbecd81e62f.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XzKEBxcE5SZxek0r41NCfvrVw9qTEdnUe8KKkTfTtgg="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/201c6a4a-b653-4d17-88c2-bcbecd81e62f.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\201c6a4a-b653-4d17-88c2-bcbecd81e62f.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "49112"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XzKEBxcE5SZxek0r41NCfvrVw9qTEdnUe8KKkTfTtgg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 22:03:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XzKEBxcE5SZxek0r41NCfvrVw9qTEdnUe8KKkTfTtgg="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/21f38afd-85cb-4b95-84e6-87bbf50e0787.igqdpzu6pq.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\21f38afd-85cb-4b95-84e6-87bbf50e0787.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "144524"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MkyZdFmmgnkFz1UHMfCzyu28cMK9bI/JYYvT537s+0o=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:03:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "igqdpzu6pq"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/21f38afd-85cb-4b95-84e6-87bbf50e0787.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-MkyZdFmmgnkFz1UHMfCzyu28cMK9bI/JYYvT537s+0o="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/21f38afd-85cb-4b95-84e6-87bbf50e0787.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\21f38afd-85cb-4b95-84e6-87bbf50e0787.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "144524"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MkyZdFmmgnkFz1UHMfCzyu28cMK9bI/JYYvT537s+0o=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:03:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-MkyZdFmmgnkFz1UHMfCzyu28cMK9bI/JYYvT537s+0o="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/25a1a192-6107-401f-b747-8a1bf0b2df09.djb2spq8c2.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\25a1a192-6107-401f-b747-8a1bf0b2df09.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "167051"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"FxnpVPzGbweiBaRJ7aRK59RN8PGiUipjqdAFC5CBt2Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 20:53:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "djb2spq8c2"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/25a1a192-6107-401f-b747-8a1bf0b2df09.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-FxnpVPzGbweiBaRJ7aRK59RN8PGiUipjqdAFC5CBt2Q="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/25a1a192-6107-401f-b747-8a1bf0b2df09.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\25a1a192-6107-401f-b747-8a1bf0b2df09.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "167051"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"FxnpVPzGbweiBaRJ7aRK59RN8PGiUipjqdAFC5CBt2Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 20:53:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-FxnpVPzGbweiBaRJ7aRK59RN8PGiUipjqdAFC5CBt2Q="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/26df73f3-d43e-4ab7-824a-4d1c6aecb371.8zbomhsda5.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\26df73f3-d43e-4ab7-824a-4d1c6aecb371.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "126455"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XPO43uMzvByTCF0N3+FZgnsyofrXnRNOEojNgqiTKXk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:53:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8zbomhsda5"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/26df73f3-d43e-4ab7-824a-4d1c6aecb371.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XPO43uMzvByTCF0N3+FZgnsyofrXnRNOEojNgqiTKXk="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/26df73f3-d43e-4ab7-824a-4d1c6aecb371.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\26df73f3-d43e-4ab7-824a-4d1c6aecb371.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "126455"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XPO43uMzvByTCF0N3+FZgnsyofrXnRNOEojNgqiTKXk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:53:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XPO43uMzvByTCF0N3+FZgnsyofrXnRNOEojNgqiTKXk="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/29433e73-3e62-4a42-8894-da82ab5bfb21.3lu0ozg2y2.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\29433e73-3e62-4a42-8894-da82ab5bfb21.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "190132"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KWHsVMlhqh7yteTMYI4mesyx95fEHXExE+YSOPeMeAs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:23:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3lu0ozg2y2"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/29433e73-3e62-4a42-8894-da82ab5bfb21.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-KWHsVMlhqh7yteTMYI4mesyx95fEHXExE+YSOPeMeAs="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/29433e73-3e62-4a42-8894-da82ab5bfb21.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\29433e73-3e62-4a42-8894-da82ab5bfb21.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "190132"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KWHsVMlhqh7yteTMYI4mesyx95fEHXExE+YSOPeMeAs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:23:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-KWHsVMlhqh7yteTMYI4mesyx95fEHXExE+YSOPeMeAs="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/38b8ed27-8e6f-4e7e-a6ff-febd2443260b.dvi8i0ek6v.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\38b8ed27-8e6f-4e7e-a6ff-febd2443260b.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "120154"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iUOl0M4/wbon93EzIbTAtUzsRshoPCvGMuyNEuiCwH0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:34:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "dvi8i0ek6v"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/38b8ed27-8e6f-4e7e-a6ff-febd2443260b.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-iUOl0M4/wbon93EzIbTAtUzsRshoPCvGMuyNEuiCwH0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/38b8ed27-8e6f-4e7e-a6ff-febd2443260b.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\38b8ed27-8e6f-4e7e-a6ff-febd2443260b.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "120154"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iUOl0M4/wbon93EzIbTAtUzsRshoPCvGMuyNEuiCwH0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:34:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-iUOl0M4/wbon93EzIbTAtUzsRshoPCvGMuyNEuiCwH0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/4115dba2-fc2c-4404-87c9-f719a52f5a6b.dvi8i0ek6v.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\4115dba2-fc2c-4404-87c9-f719a52f5a6b.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "120154"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iUOl0M4/wbon93EzIbTAtUzsRshoPCvGMuyNEuiCwH0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:34:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "dvi8i0ek6v"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/4115dba2-fc2c-4404-87c9-f719a52f5a6b.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-iUOl0M4/wbon93EzIbTAtUzsRshoPCvGMuyNEuiCwH0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/4115dba2-fc2c-4404-87c9-f719a52f5a6b.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\4115dba2-fc2c-4404-87c9-f719a52f5a6b.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "120154"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iUOl0M4/wbon93EzIbTAtUzsRshoPCvGMuyNEuiCwH0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:34:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-iUOl0M4/wbon93EzIbTAtUzsRshoPCvGMuyNEuiCwH0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/4a98fc13-9dff-4a73-bb99-df964a36fe2d.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\4a98fc13-9dff-4a73-bb99-df964a36fe2d.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "156861"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k9FgcYl8EiVZapDfRPtIJRIG5W+NyxntaEyjp+njkDY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:23:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-k9FgcYl8EiVZapDfRPtIJRIG5W+NyxntaEyjp+njkDY="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/4a98fc13-9dff-4a73-bb99-df964a36fe2d.v15kbwlnkb.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\4a98fc13-9dff-4a73-bb99-df964a36fe2d.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "156861"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k9FgcYl8EiVZapDfRPtIJRIG5W+NyxntaEyjp+njkDY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:23:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "v15kbwlnkb"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/4a98fc13-9dff-4a73-bb99-df964a36fe2d.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-k9FgcYl8EiVZapDfRPtIJRIG5W+NyxntaEyjp+njkDY="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/52947a32-71fb-494c-829b-564fe1aabf3e.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\52947a32-71fb-494c-829b-564fe1aabf3e.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "128351"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"p6K57qVE2F/KMeF2Cka7gJtgeZL58V0VCPWU/H+3Oxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:58:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-p6K57qVE2F/KMeF2Cka7gJtgeZL58V0VCPWU/H+3Oxk="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/52947a32-71fb-494c-829b-564fe1aabf3e.x2rl5vifw2.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\52947a32-71fb-494c-829b-564fe1aabf3e.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "128351"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"p6K57qVE2F/KMeF2Cka7gJtgeZL58V0VCPWU/H+3Oxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:58:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "x2rl5vifw2"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/52947a32-71fb-494c-829b-564fe1aabf3e.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-p6K57qVE2F/KMeF2Cka7gJtgeZL58V0VCPWU/H+3Oxk="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/536609c8-be12-44a3-8a15-d24ba7a79e56.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\536609c8-be12-44a3-8a15-d24ba7a79e56.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "105360"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YREiX8WlWjqPfBFRHIy4c62PmmC1AYeAe8dNM++q/u4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:52:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-YREiX8WlWjqPfBFRHIy4c62PmmC1AYeAe8dNM++q/u4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/536609c8-be12-44a3-8a15-d24ba7a79e56.zvik2wpgjy.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\536609c8-be12-44a3-8a15-d24ba7a79e56.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "105360"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YREiX8WlWjqPfBFRHIy4c62PmmC1AYeAe8dNM++q/u4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:52:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zvik2wpgjy"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/536609c8-be12-44a3-8a15-d24ba7a79e56.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-YREiX8WlWjqPfBFRHIy4c62PmmC1AYeAe8dNM++q/u4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/5743536f-9ada-4c15-9431-ffd4e7f9af69.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\5743536f-9ada-4c15-9431-ffd4e7f9af69.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "128351"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"p6K57qVE2F/KMeF2Cka7gJtgeZL58V0VCPWU/H+3Oxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:58:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-p6K57qVE2F/KMeF2Cka7gJtgeZL58V0VCPWU/H+3Oxk="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/5743536f-9ada-4c15-9431-ffd4e7f9af69.x2rl5vifw2.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\5743536f-9ada-4c15-9431-ffd4e7f9af69.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "128351"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"p6K57qVE2F/KMeF2Cka7gJtgeZL58V0VCPWU/H+3Oxk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:58:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "x2rl5vifw2"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/5743536f-9ada-4c15-9431-ffd4e7f9af69.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-p6K57qVE2F/KMeF2Cka7gJtgeZL58V0VCPWU/H+3Oxk="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/5d2a1552-7624-4a97-9628-32f909a48909.59alwhfunh.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\5d2a1552-7624-4a97-9628-32f909a48909.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "132109"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"12TPqL2ndDas9N405e3u1smyx+QnG89eK705F1miXSU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 20:56:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "59alwhfunh"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/5d2a1552-7624-4a97-9628-32f909a48909.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-12TPqL2ndDas9N405e3u1smyx+QnG89eK705F1miXSU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/5d2a1552-7624-4a97-9628-32f909a48909.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\5d2a1552-7624-4a97-9628-32f909a48909.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "132109"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"12TPqL2ndDas9N405e3u1smyx+QnG89eK705F1miXSU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 20:56:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-12TPqL2ndDas9N405e3u1smyx+QnG89eK705F1miXSU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/67591b38-44d0-4d48-88f9-9f2243f1f22a.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\67591b38-44d0-4d48-88f9-9f2243f1f22a.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "156861"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k9FgcYl8EiVZapDfRPtIJRIG5W+NyxntaEyjp+njkDY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:23:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-k9FgcYl8EiVZapDfRPtIJRIG5W+NyxntaEyjp+njkDY="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/67591b38-44d0-4d48-88f9-9f2243f1f22a.v15kbwlnkb.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\67591b38-44d0-4d48-88f9-9f2243f1f22a.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "156861"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k9FgcYl8EiVZapDfRPtIJRIG5W+NyxntaEyjp+njkDY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:23:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "v15kbwlnkb"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/67591b38-44d0-4d48-88f9-9f2243f1f22a.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-k9FgcYl8EiVZapDfRPtIJRIG5W+NyxntaEyjp+njkDY="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/6e1e8c69-609a-4ca7-9a5d-912884ff108f.euak8igv8o.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\6e1e8c69-609a-4ca7-9a5d-912884ff108f.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "41608"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5sNdZco0yyQbagXBM2ZwNraqSD7a7z42lSy4RdeqBLE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 22:03:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "euak8igv8o"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/6e1e8c69-609a-4ca7-9a5d-912884ff108f.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-5sNdZco0yyQbagXBM2ZwNraqSD7a7z42lSy4RdeqBLE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/6e1e8c69-609a-4ca7-9a5d-912884ff108f.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\6e1e8c69-609a-4ca7-9a5d-912884ff108f.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "41608"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5sNdZco0yyQbagXBM2ZwNraqSD7a7z42lSy4RdeqBLE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 22:03:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-5sNdZco0yyQbagXBM2ZwNraqSD7a7z42lSy4RdeqBLE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/730c165b-fa5f-4d3c-9772-fffd8867f07b.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\730c165b-fa5f-4d3c-9772-fffd8867f07b.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "217642"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"llJ9MQIP4gMvPpG9cjuTEYDF/gJ3R2seHqPiru49z14=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 07:57:27 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-llJ9MQIP4gMvPpG9cjuTEYDF/gJ3R2seHqPiru49z14="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/730c165b-fa5f-4d3c-9772-fffd8867f07b.uiv8h8z4eu.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\730c165b-fa5f-4d3c-9772-fffd8867f07b.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "217642"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"llJ9MQIP4gMvPpG9cjuTEYDF/gJ3R2seHqPiru49z14=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 07:57:27 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "uiv8h8z4eu"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/730c165b-fa5f-4d3c-9772-fffd8867f07b.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-llJ9MQIP4gMvPpG9cjuTEYDF/gJ3R2seHqPiru49z14="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/76388c68-3641-47d9-9681-0fa4178b9775.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\76388c68-3641-47d9-9681-0fa4178b9775.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "130389"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kAX5TArzNOLh4FbtOO/sfU+RB+Ch01tLEz3qWLflyW0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:02:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-kAX5TArzNOLh4FbtOO/sfU+RB+Ch01tLEz3qWLflyW0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/76388c68-3641-47d9-9681-0fa4178b9775.sxrgp4wfcv.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\76388c68-3641-47d9-9681-0fa4178b9775.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "130389"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kAX5TArzNOLh4FbtOO/sfU+RB+Ch01tLEz3qWLflyW0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:02:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "sxrgp4wfcv"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/76388c68-3641-47d9-9681-0fa4178b9775.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-kAX5TArzNOLh4FbtOO/sfU+RB+Ch01tLEz3qWLflyW0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/78ea6c9f-3d38-435a-b12a-e427fb993454.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\78ea6c9f-3d38-435a-b12a-e427fb993454.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147578"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"RkD8BSDnrXp/kqStYZst439W3DGlEDiUlw26dVoOo5s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:21:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-RkD8BSDnrXp/kqStYZst439W3DGlEDiUlw26dVoOo5s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/78ea6c9f-3d38-435a-b12a-e427fb993454.q3kmhgcmkb.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\78ea6c9f-3d38-435a-b12a-e427fb993454.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147578"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"RkD8BSDnrXp/kqStYZst439W3DGlEDiUlw26dVoOo5s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:21:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "q3kmhgcmkb"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/78ea6c9f-3d38-435a-b12a-e427fb993454.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-RkD8BSDnrXp/kqStYZst439W3DGlEDiUlw26dVoOo5s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/7bdef1f4-6446-43b5-9f77-c0ebcae86f85.3lu0ozg2y2.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\7bdef1f4-6446-43b5-9f77-c0ebcae86f85.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "190132"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KWHsVMlhqh7yteTMYI4mesyx95fEHXExE+YSOPeMeAs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:23:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3lu0ozg2y2"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/7bdef1f4-6446-43b5-9f77-c0ebcae86f85.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-KWHsVMlhqh7yteTMYI4mesyx95fEHXExE+YSOPeMeAs="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/7bdef1f4-6446-43b5-9f77-c0ebcae86f85.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\7bdef1f4-6446-43b5-9f77-c0ebcae86f85.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "190132"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KWHsVMlhqh7yteTMYI4mesyx95fEHXExE+YSOPeMeAs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:23:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-KWHsVMlhqh7yteTMYI4mesyx95fEHXExE+YSOPeMeAs="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/7e867c09-b5a1-49bb-95b8-16c8d83dc52c.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\7e867c09-b5a1-49bb-95b8-16c8d83dc52c.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "149479"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"51Nu/xNEktcXVU9SqsosI+idTDFlE0ZuY41LBo15Jn0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 20:59:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-51Nu/xNEktcXVU9SqsosI+idTDFlE0ZuY41LBo15Jn0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/7e867c09-b5a1-49bb-95b8-16c8d83dc52c.v6jnzcmm8k.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\7e867c09-b5a1-49bb-95b8-16c8d83dc52c.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "149479"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"51Nu/xNEktcXVU9SqsosI+idTDFlE0ZuY41LBo15Jn0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 20:59:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "v6jnzcmm8k"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/7e867c09-b5a1-49bb-95b8-16c8d83dc52c.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-51Nu/xNEktcXVU9SqsosI+idTDFlE0ZuY41LBo15Jn0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/840a703b-8d76-4b8b-9485-9839d4b23778.36oryglo72.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\840a703b-8d76-4b8b-9485-9839d4b23778.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "120704"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"G6UGRQ3c3qAtiRJVIi8ExlSPvFeTbAsbpb+7KrpqAXw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:34:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "36oryglo72"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/840a703b-8d76-4b8b-9485-9839d4b23778.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-G6UGRQ3c3qAtiRJVIi8ExlSPvFeTbAsbpb+7KrpqAXw="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/840a703b-8d76-4b8b-9485-9839d4b23778.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\840a703b-8d76-4b8b-9485-9839d4b23778.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "120704"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"G6UGRQ3c3qAtiRJVIi8ExlSPvFeTbAsbpb+7KrpqAXw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:34:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-G6UGRQ3c3qAtiRJVIi8ExlSPvFeTbAsbpb+7KrpqAXw="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/885c647e-0c9c-4749-8e75-0a5124fc4e01.cgko2ci7rv.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\885c647e-0c9c-4749-8e75-0a5124fc4e01.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "290231"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jE/ecc2IuGx5xALhq4ysbHQT3QsBf5iU3QtuG4hMNhU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 08:34:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "cgko2ci7rv"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/885c647e-0c9c-4749-8e75-0a5124fc4e01.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jE/ecc2IuGx5xALhq4ysbHQT3QsBf5iU3QtuG4hMNhU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/885c647e-0c9c-4749-8e75-0a5124fc4e01.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\885c647e-0c9c-4749-8e75-0a5124fc4e01.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "290231"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jE/ecc2IuGx5xALhq4ysbHQT3QsBf5iU3QtuG4hMNhU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 08:34:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jE/ecc2IuGx5xALhq4ysbHQT3QsBf5iU3QtuG4hMNhU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/8b79c9fc-cdf9-4baf-bc1f-1f4ab9d4c611.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\8b79c9fc-cdf9-4baf-bc1f-1f4ab9d4c611.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "127018"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xfcYp7mjiTbxUebdaYM7TgSVxHOtVWu6E7yyAYiAdpw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:57:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-xfcYp7mjiTbxUebdaYM7TgSVxHOtVWu6E7yyAYiAdpw="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/8b79c9fc-cdf9-4baf-bc1f-1f4ab9d4c611.n9mynv14jz.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\8b79c9fc-cdf9-4baf-bc1f-1f4ab9d4c611.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "127018"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xfcYp7mjiTbxUebdaYM7TgSVxHOtVWu6E7yyAYiAdpw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:57:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "n9mynv14jz"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/8b79c9fc-cdf9-4baf-bc1f-1f4ab9d4c611.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-xfcYp7mjiTbxUebdaYM7TgSVxHOtVWu6E7yyAYiAdpw="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/8db90cd4-beb2-433d-b907-9418ee23a89f.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\8db90cd4-beb2-433d-b907-9418ee23a89f.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "98206"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9wLEeC4u8Q7o2UTZNalNoKQmodo4Of+RFcZGwW4MwHU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:24:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9wLEeC4u8Q7o2UTZNalNoKQmodo4Of+RFcZGwW4MwHU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/8db90cd4-beb2-433d-b907-9418ee23a89f.l5sie0p15v.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\8db90cd4-beb2-433d-b907-9418ee23a89f.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "98206"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9wLEeC4u8Q7o2UTZNalNoKQmodo4Of+RFcZGwW4MwHU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:24:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "l5sie0p15v"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/8db90cd4-beb2-433d-b907-9418ee23a89f.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9wLEeC4u8Q7o2UTZNalNoKQmodo4Of+RFcZGwW4MwHU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/8f4f2473-95f8-451a-ae6d-57e2af1716ee.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\8f4f2473-95f8-451a-ae6d-57e2af1716ee.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "127018"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xfcYp7mjiTbxUebdaYM7TgSVxHOtVWu6E7yyAYiAdpw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:57:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-xfcYp7mjiTbxUebdaYM7TgSVxHOtVWu6E7yyAYiAdpw="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/8f4f2473-95f8-451a-ae6d-57e2af1716ee.n9mynv14jz.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\8f4f2473-95f8-451a-ae6d-57e2af1716ee.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "127018"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xfcYp7mjiTbxUebdaYM7TgSVxHOtVWu6E7yyAYiAdpw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:57:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "n9mynv14jz"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/8f4f2473-95f8-451a-ae6d-57e2af1716ee.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-xfcYp7mjiTbxUebdaYM7TgSVxHOtVWu6E7yyAYiAdpw="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/98899758-673b-4eba-9ee1-8055dfedd204.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\98899758-673b-4eba-9ee1-8055dfedd204.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147578"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"RkD8BSDnrXp/kqStYZst439W3DGlEDiUlw26dVoOo5s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:21:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-RkD8BSDnrXp/kqStYZst439W3DGlEDiUlw26dVoOo5s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/98899758-673b-4eba-9ee1-8055dfedd204.q3kmhgcmkb.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\98899758-673b-4eba-9ee1-8055dfedd204.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147578"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"RkD8BSDnrXp/kqStYZst439W3DGlEDiUlw26dVoOo5s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:21:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "q3kmhgcmkb"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/98899758-673b-4eba-9ee1-8055dfedd204.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-RkD8BSDnrXp/kqStYZst439W3DGlEDiUlw26dVoOo5s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/992177b1-6fe6-43b3-adc4-20bd96b6aec3.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\992177b1-6fe6-43b3-adc4-20bd96b6aec3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "130389"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kAX5TArzNOLh4FbtOO/sfU+RB+Ch01tLEz3qWLflyW0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:02:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-kAX5TArzNOLh4FbtOO/sfU+RB+Ch01tLEz3qWLflyW0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/992177b1-6fe6-43b3-adc4-20bd96b6aec3.sxrgp4wfcv.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\992177b1-6fe6-43b3-adc4-20bd96b6aec3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "130389"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kAX5TArzNOLh4FbtOO/sfU+RB+Ch01tLEz3qWLflyW0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:02:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "sxrgp4wfcv"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/992177b1-6fe6-43b3-adc4-20bd96b6aec3.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-kAX5TArzNOLh4FbtOO/sfU+RB+Ch01tLEz3qWLflyW0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/9cceb1a4-fa9a-4212-97fd-f88ee357d5a1.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\9cceb1a4-fa9a-4212-97fd-f88ee357d5a1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "105360"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YREiX8WlWjqPfBFRHIy4c62PmmC1AYeAe8dNM++q/u4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:52:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-YREiX8WlWjqPfBFRHIy4c62PmmC1AYeAe8dNM++q/u4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/9cceb1a4-fa9a-4212-97fd-f88ee357d5a1.zvik2wpgjy.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\9cceb1a4-fa9a-4212-97fd-f88ee357d5a1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "105360"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YREiX8WlWjqPfBFRHIy4c62PmmC1AYeAe8dNM++q/u4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:52:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zvik2wpgjy"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/9cceb1a4-fa9a-4212-97fd-f88ee357d5a1.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-YREiX8WlWjqPfBFRHIy4c62PmmC1AYeAe8dNM++q/u4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/ab47d192-359e-4619-9944-521c2982ce77.85gzpycmc3.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\ab47d192-359e-4619-9944-521c2982ce77.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "148399"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fP2Zyjtt4PtkDM/EoTch7wElHIUMT9Lxty6kYaXhAmY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:03:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "85gzpycmc3"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/ab47d192-359e-4619-9944-521c2982ce77.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fP2Zyjtt4PtkDM/EoTch7wElHIUMT9Lxty6kYaXhAmY="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/ab47d192-359e-4619-9944-521c2982ce77.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\ab47d192-359e-4619-9944-521c2982ce77.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "148399"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fP2Zyjtt4PtkDM/EoTch7wElHIUMT9Lxty6kYaXhAmY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:03:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-fP2Zyjtt4PtkDM/EoTch7wElHIUMT9Lxty6kYaXhAmY="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/ad34db8b-dd31-49a4-9718-4d3259a7c9b1.igqdpzu6pq.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\ad34db8b-dd31-49a4-9718-4d3259a7c9b1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "144524"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MkyZdFmmgnkFz1UHMfCzyu28cMK9bI/JYYvT537s+0o=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:03:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "igqdpzu6pq"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/ad34db8b-dd31-49a4-9718-4d3259a7c9b1.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-MkyZdFmmgnkFz1UHMfCzyu28cMK9bI/JYYvT537s+0o="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/ad34db8b-dd31-49a4-9718-4d3259a7c9b1.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\ad34db8b-dd31-49a4-9718-4d3259a7c9b1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "144524"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MkyZdFmmgnkFz1UHMfCzyu28cMK9bI/JYYvT537s+0o=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:03:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-MkyZdFmmgnkFz1UHMfCzyu28cMK9bI/JYYvT537s+0o="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/b3fbbfd2-9e34-4451-87a4-61e8f5623b10.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\b3fbbfd2-9e34-4451-87a4-61e8f5623b10.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "149479"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"51Nu/xNEktcXVU9SqsosI+idTDFlE0ZuY41LBo15Jn0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 20:59:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-51Nu/xNEktcXVU9SqsosI+idTDFlE0ZuY41LBo15Jn0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/b3fbbfd2-9e34-4451-87a4-61e8f5623b10.v6jnzcmm8k.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\b3fbbfd2-9e34-4451-87a4-61e8f5623b10.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "149479"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"51Nu/xNEktcXVU9SqsosI+idTDFlE0ZuY41LBo15Jn0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 20:59:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "v6jnzcmm8k"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/b3fbbfd2-9e34-4451-87a4-61e8f5623b10.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-51Nu/xNEktcXVU9SqsosI+idTDFlE0ZuY41LBo15Jn0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/c23e0339-4cc2-45da-a4c4-f26d865f794e.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\c23e0339-4cc2-45da-a4c4-f26d865f794e.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "188221"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"D2zsi0Moig0Z5uJ7VU/yireu6A+QVdEmUDHvZFYygfQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:01:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-D2zsi0Moig0Z5uJ7VU/yireu6A+QVdEmUDHvZFYygfQ="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/c23e0339-4cc2-45da-a4c4-f26d865f794e.jrn7g6x08l.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\c23e0339-4cc2-45da-a4c4-f26d865f794e.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "188221"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"D2zsi0Moig0Z5uJ7VU/yireu6A+QVdEmUDHvZFYygfQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:01:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jrn7g6x08l"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/c23e0339-4cc2-45da-a4c4-f26d865f794e.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-D2zsi0Moig0Z5uJ7VU/yireu6A+QVdEmUDHvZFYygfQ="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/c25d3206-bcaa-4e62-a54e-c1c71b997cdb_1.avaogp9wbo.docx",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\c25d3206-bcaa-4e62-a54e-c1c71b997cdb_1.docx",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14942"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+g5Q8sRB6g6i7trd0CSmvoyjQFfIAi6trwDgW4C9ITw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 01 Sep 2025 13:57:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "avaogp9wbo"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/c25d3206-bcaa-4e62-a54e-c1c71b997cdb_1.docx"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-+g5Q8sRB6g6i7trd0CSmvoyjQFfIAi6trwDgW4C9ITw="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/c25d3206-bcaa-4e62-a54e-c1c71b997cdb_1.docx",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\c25d3206-bcaa-4e62-a54e-c1c71b997cdb_1.docx",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14942"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+g5Q8sRB6g6i7trd0CSmvoyjQFfIAi6trwDgW4C9ITw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 01 Sep 2025 13:57:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-+g5Q8sRB6g6i7trd0CSmvoyjQFfIAi6trwDgW4C9ITw="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cd0155e2-ec9a-488a-9208-90c1a742574b.59alwhfunh.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\cd0155e2-ec9a-488a-9208-90c1a742574b.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "132109"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"12TPqL2ndDas9N405e3u1smyx+QnG89eK705F1miXSU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 20:56:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "59alwhfunh"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cd0155e2-ec9a-488a-9208-90c1a742574b.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-12TPqL2ndDas9N405e3u1smyx+QnG89eK705F1miXSU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cd0155e2-ec9a-488a-9208-90c1a742574b.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\cd0155e2-ec9a-488a-9208-90c1a742574b.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "132109"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"12TPqL2ndDas9N405e3u1smyx+QnG89eK705F1miXSU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 20:56:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-12TPqL2ndDas9N405e3u1smyx+QnG89eK705F1miXSU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/d0aa7a8a-65e7-4df6-a04b-ac74102dff9d.euak8igv8o.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\d0aa7a8a-65e7-4df6-a04b-ac74102dff9d.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "41608"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5sNdZco0yyQbagXBM2ZwNraqSD7a7z42lSy4RdeqBLE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 22:03:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "euak8igv8o"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/d0aa7a8a-65e7-4df6-a04b-ac74102dff9d.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-5sNdZco0yyQbagXBM2ZwNraqSD7a7z42lSy4RdeqBLE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/d0aa7a8a-65e7-4df6-a04b-ac74102dff9d.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\d0aa7a8a-65e7-4df6-a04b-ac74102dff9d.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "41608"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5sNdZco0yyQbagXBM2ZwNraqSD7a7z42lSy4RdeqBLE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 22:03:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-5sNdZco0yyQbagXBM2ZwNraqSD7a7z42lSy4RdeqBLE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/d1571a8f-575b-4682-b470-8d14aa7c106e.e928maqhyx.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\d1571a8f-575b-4682-b470-8d14aa7c106e.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "437938"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jiRsKT6WhFnHKOda+qU/r8++76DCGdwBNUU3iCPpu6I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 09 Sep 2025 14:29:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "e928maqhyx"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/d1571a8f-575b-4682-b470-8d14aa7c106e.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jiRsKT6WhFnHKOda+qU/r8++76DCGdwBNUU3iCPpu6I="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/d1571a8f-575b-4682-b470-8d14aa7c106e.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\d1571a8f-575b-4682-b470-8d14aa7c106e.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "437938"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jiRsKT6WhFnHKOda+qU/r8++76DCGdwBNUU3iCPpu6I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 09 Sep 2025 14:29:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jiRsKT6WhFnHKOda+qU/r8++76DCGdwBNUU3iCPpu6I="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/d8b51d63-3136-4a9d-bab1-cdf6d30ec2df.85gzpycmc3.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\d8b51d63-3136-4a9d-bab1-cdf6d30ec2df.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "148399"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fP2Zyjtt4PtkDM/EoTch7wElHIUMT9Lxty6kYaXhAmY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:03:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "85gzpycmc3"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/d8b51d63-3136-4a9d-bab1-cdf6d30ec2df.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fP2Zyjtt4PtkDM/EoTch7wElHIUMT9Lxty6kYaXhAmY="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/d8b51d63-3136-4a9d-bab1-cdf6d30ec2df.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\d8b51d63-3136-4a9d-bab1-cdf6d30ec2df.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "148399"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fP2Zyjtt4PtkDM/EoTch7wElHIUMT9Lxty6kYaXhAmY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:03:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-fP2Zyjtt4PtkDM/EoTch7wElHIUMT9Lxty6kYaXhAmY="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/e2e54435-26e2-43ff-ba60-ad94a463ba32.36oryglo72.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\e2e54435-26e2-43ff-ba60-ad94a463ba32.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "120704"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"G6UGRQ3c3qAtiRJVIi8ExlSPvFeTbAsbpb+7KrpqAXw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:34:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "36oryglo72"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/e2e54435-26e2-43ff-ba60-ad94a463ba32.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-G6UGRQ3c3qAtiRJVIi8ExlSPvFeTbAsbpb+7KrpqAXw="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/e2e54435-26e2-43ff-ba60-ad94a463ba32.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\e2e54435-26e2-43ff-ba60-ad94a463ba32.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "120704"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"G6UGRQ3c3qAtiRJVIi8ExlSPvFeTbAsbpb+7KrpqAXw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:34:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-G6UGRQ3c3qAtiRJVIi8ExlSPvFeTbAsbpb+7KrpqAXw="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/e43bf9b1-f391-4ce8-97af-e5d3fa07dfed.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\e43bf9b1-f391-4ce8-97af-e5d3fa07dfed.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "217642"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"llJ9MQIP4gMvPpG9cjuTEYDF/gJ3R2seHqPiru49z14=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 07:57:27 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-llJ9MQIP4gMvPpG9cjuTEYDF/gJ3R2seHqPiru49z14="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/e43bf9b1-f391-4ce8-97af-e5d3fa07dfed.uiv8h8z4eu.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\e43bf9b1-f391-4ce8-97af-e5d3fa07dfed.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "217642"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"llJ9MQIP4gMvPpG9cjuTEYDF/gJ3R2seHqPiru49z14=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 07:57:27 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "uiv8h8z4eu"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/e43bf9b1-f391-4ce8-97af-e5d3fa07dfed.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-llJ9MQIP4gMvPpG9cjuTEYDF/gJ3R2seHqPiru49z14="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/f01fbddb-3858-4b92-8b08-bc2172dc45cf.8zbomhsda5.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\f01fbddb-3858-4b92-8b08-bc2172dc45cf.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "126455"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XPO43uMzvByTCF0N3+FZgnsyofrXnRNOEojNgqiTKXk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:53:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8zbomhsda5"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/f01fbddb-3858-4b92-8b08-bc2172dc45cf.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XPO43uMzvByTCF0N3+FZgnsyofrXnRNOEojNgqiTKXk="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/f01fbddb-3858-4b92-8b08-bc2172dc45cf.jpg",
+      "AssetFile": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\f01fbddb-3858-4b92-8b08-bc2172dc45cf.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "126455"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XPO43uMzvByTCF0N3+FZgnsyofrXnRNOEojNgqiTKXk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Sep 2025 21:53:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XPO43uMzvByTCF0N3+FZgnsyofrXnRNOEojNgqiTKXk="
+        }
+      ]
+    }
+  ]
+}

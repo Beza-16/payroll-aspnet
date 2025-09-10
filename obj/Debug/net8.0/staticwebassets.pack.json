@@ -1,0 +1,213 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\images\\employees\\employee_293d2f81-f40f-490f-9cbc-6c2f9c31999a.jpg",
+      "PackagePath": "staticwebassets\\images\\employees\\employee_293d2f81-f40f-490f-9cbc-6c2f9c31999a.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\images\\employees\\employee_9ed7ba9d-c97b-4e7d-af3b-60dc0d392d61.jpg",
+      "PackagePath": "staticwebassets\\images\\employees\\employee_9ed7ba9d-c97b-4e7d-af3b-60dc0d392d61.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\099086c9-157e-409a-8049-6c6cdb3e533b.jpg",
+      "PackagePath": "staticwebassets\\uploads\\099086c9-157e-409a-8049-6c6cdb3e533b.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\0b61c7e9-bba8-4195-9e98-2a381789755d.jpg",
+      "PackagePath": "staticwebassets\\uploads\\0b61c7e9-bba8-4195-9e98-2a381789755d.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\0bdf59ae-7888-4a2c-8b8f-0f6f79fc8089.jpg",
+      "PackagePath": "staticwebassets\\uploads\\0bdf59ae-7888-4a2c-8b8f-0f6f79fc8089.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\0ebe880a-eefa-4136-a83b-d9c6fdc00a50.jpg",
+      "PackagePath": "staticwebassets\\uploads\\0ebe880a-eefa-4136-a83b-d9c6fdc00a50.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\14be0aad-1444-4fd5-9543-4ad4a2e8c015.jpg",
+      "PackagePath": "staticwebassets\\uploads\\14be0aad-1444-4fd5-9543-4ad4a2e8c015.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\1e7595e2-a62e-4fc3-a27d-6ae30edfbe92.jpg",
+      "PackagePath": "staticwebassets\\uploads\\1e7595e2-a62e-4fc3-a27d-6ae30edfbe92.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\201c6a4a-b653-4d17-88c2-bcbecd81e62f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\201c6a4a-b653-4d17-88c2-bcbecd81e62f.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\21f38afd-85cb-4b95-84e6-87bbf50e0787.jpg",
+      "PackagePath": "staticwebassets\\uploads\\21f38afd-85cb-4b95-84e6-87bbf50e0787.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\25a1a192-6107-401f-b747-8a1bf0b2df09.jpg",
+      "PackagePath": "staticwebassets\\uploads\\25a1a192-6107-401f-b747-8a1bf0b2df09.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\26df73f3-d43e-4ab7-824a-4d1c6aecb371.jpg",
+      "PackagePath": "staticwebassets\\uploads\\26df73f3-d43e-4ab7-824a-4d1c6aecb371.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\29433e73-3e62-4a42-8894-da82ab5bfb21.jpg",
+      "PackagePath": "staticwebassets\\uploads\\29433e73-3e62-4a42-8894-da82ab5bfb21.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\38b8ed27-8e6f-4e7e-a6ff-febd2443260b.jpg",
+      "PackagePath": "staticwebassets\\uploads\\38b8ed27-8e6f-4e7e-a6ff-febd2443260b.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\4115dba2-fc2c-4404-87c9-f719a52f5a6b.jpg",
+      "PackagePath": "staticwebassets\\uploads\\4115dba2-fc2c-4404-87c9-f719a52f5a6b.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\4a98fc13-9dff-4a73-bb99-df964a36fe2d.jpg",
+      "PackagePath": "staticwebassets\\uploads\\4a98fc13-9dff-4a73-bb99-df964a36fe2d.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\52947a32-71fb-494c-829b-564fe1aabf3e.jpg",
+      "PackagePath": "staticwebassets\\uploads\\52947a32-71fb-494c-829b-564fe1aabf3e.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\536609c8-be12-44a3-8a15-d24ba7a79e56.jpg",
+      "PackagePath": "staticwebassets\\uploads\\536609c8-be12-44a3-8a15-d24ba7a79e56.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\5743536f-9ada-4c15-9431-ffd4e7f9af69.jpg",
+      "PackagePath": "staticwebassets\\uploads\\5743536f-9ada-4c15-9431-ffd4e7f9af69.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\5d2a1552-7624-4a97-9628-32f909a48909.jpg",
+      "PackagePath": "staticwebassets\\uploads\\5d2a1552-7624-4a97-9628-32f909a48909.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\67591b38-44d0-4d48-88f9-9f2243f1f22a.jpg",
+      "PackagePath": "staticwebassets\\uploads\\67591b38-44d0-4d48-88f9-9f2243f1f22a.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\6e1e8c69-609a-4ca7-9a5d-912884ff108f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\6e1e8c69-609a-4ca7-9a5d-912884ff108f.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\730c165b-fa5f-4d3c-9772-fffd8867f07b.jpg",
+      "PackagePath": "staticwebassets\\uploads\\730c165b-fa5f-4d3c-9772-fffd8867f07b.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\76388c68-3641-47d9-9681-0fa4178b9775.jpg",
+      "PackagePath": "staticwebassets\\uploads\\76388c68-3641-47d9-9681-0fa4178b9775.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\78ea6c9f-3d38-435a-b12a-e427fb993454.jpg",
+      "PackagePath": "staticwebassets\\uploads\\78ea6c9f-3d38-435a-b12a-e427fb993454.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\7bdef1f4-6446-43b5-9f77-c0ebcae86f85.jpg",
+      "PackagePath": "staticwebassets\\uploads\\7bdef1f4-6446-43b5-9f77-c0ebcae86f85.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\7e867c09-b5a1-49bb-95b8-16c8d83dc52c.jpg",
+      "PackagePath": "staticwebassets\\uploads\\7e867c09-b5a1-49bb-95b8-16c8d83dc52c.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\840a703b-8d76-4b8b-9485-9839d4b23778.jpg",
+      "PackagePath": "staticwebassets\\uploads\\840a703b-8d76-4b8b-9485-9839d4b23778.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\885c647e-0c9c-4749-8e75-0a5124fc4e01.jpg",
+      "PackagePath": "staticwebassets\\uploads\\885c647e-0c9c-4749-8e75-0a5124fc4e01.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\8b79c9fc-cdf9-4baf-bc1f-1f4ab9d4c611.jpg",
+      "PackagePath": "staticwebassets\\uploads\\8b79c9fc-cdf9-4baf-bc1f-1f4ab9d4c611.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\8db90cd4-beb2-433d-b907-9418ee23a89f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\8db90cd4-beb2-433d-b907-9418ee23a89f.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\8f4f2473-95f8-451a-ae6d-57e2af1716ee.jpg",
+      "PackagePath": "staticwebassets\\uploads\\8f4f2473-95f8-451a-ae6d-57e2af1716ee.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\98899758-673b-4eba-9ee1-8055dfedd204.jpg",
+      "PackagePath": "staticwebassets\\uploads\\98899758-673b-4eba-9ee1-8055dfedd204.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\992177b1-6fe6-43b3-adc4-20bd96b6aec3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\992177b1-6fe6-43b3-adc4-20bd96b6aec3.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\9cceb1a4-fa9a-4212-97fd-f88ee357d5a1.jpg",
+      "PackagePath": "staticwebassets\\uploads\\9cceb1a4-fa9a-4212-97fd-f88ee357d5a1.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\ab47d192-359e-4619-9944-521c2982ce77.jpg",
+      "PackagePath": "staticwebassets\\uploads\\ab47d192-359e-4619-9944-521c2982ce77.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\ad34db8b-dd31-49a4-9718-4d3259a7c9b1.jpg",
+      "PackagePath": "staticwebassets\\uploads\\ad34db8b-dd31-49a4-9718-4d3259a7c9b1.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\b3fbbfd2-9e34-4451-87a4-61e8f5623b10.jpg",
+      "PackagePath": "staticwebassets\\uploads\\b3fbbfd2-9e34-4451-87a4-61e8f5623b10.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\c23e0339-4cc2-45da-a4c4-f26d865f794e.jpg",
+      "PackagePath": "staticwebassets\\uploads\\c23e0339-4cc2-45da-a4c4-f26d865f794e.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\c25d3206-bcaa-4e62-a54e-c1c71b997cdb_1.docx",
+      "PackagePath": "staticwebassets\\uploads\\c25d3206-bcaa-4e62-a54e-c1c71b997cdb_1.docx"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\cd0155e2-ec9a-488a-9208-90c1a742574b.jpg",
+      "PackagePath": "staticwebassets\\uploads\\cd0155e2-ec9a-488a-9208-90c1a742574b.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\d0aa7a8a-65e7-4df6-a04b-ac74102dff9d.jpg",
+      "PackagePath": "staticwebassets\\uploads\\d0aa7a8a-65e7-4df6-a04b-ac74102dff9d.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\d1571a8f-575b-4682-b470-8d14aa7c106e.jpg",
+      "PackagePath": "staticwebassets\\uploads\\d1571a8f-575b-4682-b470-8d14aa7c106e.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\d8b51d63-3136-4a9d-bab1-cdf6d30ec2df.jpg",
+      "PackagePath": "staticwebassets\\uploads\\d8b51d63-3136-4a9d-bab1-cdf6d30ec2df.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\e2e54435-26e2-43ff-ba60-ad94a463ba32.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e2e54435-26e2-43ff-ba60-ad94a463ba32.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\e43bf9b1-f391-4ce8-97af-e5d3fa07dfed.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e43bf9b1-f391-4ce8-97af-e5d3fa07dfed.jpg"
+    },
+    {
+      "Id": "D:\\PayrollMVC\\Payroll\\Payroll.Web\\wwwroot\\uploads\\f01fbddb-3858-4b92-8b08-bc2172dc45cf.jpg",
+      "PackagePath": "staticwebassets\\uploads\\f01fbddb-3858-4b92-8b08-bc2172dc45cf.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Payroll.Web.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Payroll.Web.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Payroll.Web.props",
+      "PackagePath": "build\\Payroll.Web.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Payroll.Web.props",
+      "PackagePath": "buildMultiTargeting\\Payroll.Web.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Payroll.Web.props",
+      "PackagePath": "buildTransitive\\Payroll.Web.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
